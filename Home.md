@@ -1,2 +1,2 @@
-Welcome to the - wiki!
+[کایت](کایت).                         # Welcome to the - wiki!
 در دست اقدام
